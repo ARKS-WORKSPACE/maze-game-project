@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Maze Chase Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="protect.js"></script>
+
+    <h1>Maze Chase</h1>
+    <div class="container">
+        <canvas id="gameCanvas"></canvas>
+        <div class="sidebar">
+            <div id="game-info">
+                <h2>Score: <span id="score">0</span></h2>
+                <h2>High Score: <span id="highScore">0</span></h2>
+            </div>
+            <button id="logoutButton">Logout</button>
+            <button id="musicButton">Play Music</button>
+        </div>
+    </div>
+    
+    <audio id="background-music" src="beat_loop.mp3" loop></audio>
+    <script src="game.js"></script>
+</body>
+</html>
